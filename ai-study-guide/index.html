@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>광양 우리동네연구소 · 김영균 소장 AI 스터디 가이드</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --ink: #171923;
+      --muted: #5a6275;
+      --accent: #4c51bf;
+      --accent-soft: #eef0ff;
+      --teal: #0f766e;
+      --teal-soft: #e6f7f5;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 20px 16px 40px;
+    }
+    .wrap {
+      max-width: 460px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, #2d3282 0%, #4c51bf 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 24px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 24px rgba(45, 50, 130, 0.18);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: 22px;
+      line-height: 1.35;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      font-size: 14px;
+      opacity: 0.92;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 18px;
+      margin-bottom: 14px;
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .rule-list {
+      display: grid;
+      gap: 10px;
+    }
+    .rule-item {
+      background: var(--accent-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .rule-item.teal {
+      background: var(--teal-soft);
+    }
+    .rule-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+    .rule-item.teal .rule-num {
+      color: var(--teal);
+    }
+    .rule-head {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .rule-desc {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .event-box {
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    .event-box p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .cta-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--ink);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 14px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <span class="badge">샘플 웹페이지 · GitHub Pages용</span>
+      <h1>광양 우리동네연구소<br>AI 스터디 &amp; 실행 원칙</h1>
+      <p>소장 김영균 (필명 아이연맨) · 강의·실습 현장 공유 페이지</p>
+    </section>
+
+    <section class="card">
+      <div class="card-title">💡 AI 스터디 3대 원칙</div>
+      <div class="rule-list">
+        <div class="rule-item">
+          <div class="rule-num">PRINCIPLE 01</div>
+          <div class="rule-head">바꿔라</div>
+          <div class="rule-desc">기존에 손으로 하던 방식부터 AI 흐름으로 바꿉니다.</div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">PRINCIPLE 02</div>
+          <div class="rule-head">질문을 질문하라</div>
+          <div class="rule-desc">답을 구하기 전에 어떤 질문이 맞는지 AI에게 먼저 묻습니다.</div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">PRINCIPLE 03</div>
+          <div class="rule-head">시켜라</div>
+          <div class="rule-desc">직접 정리만 하지 말고 실행과 반복 작업까지 맡깁니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">🚀 AI 실행 3대 원칙</div>
+      <div class="rule-list">
+        <div class="rule-item teal">
+          <div class="rule-num">ACTION 01</div>
+          <div class="rule-head">직접 한다</div>
+          <div class="rule-desc">듣기만 하지 않고 내 일과 현장에 바로 적용해 봅니다.</div>
+        </div>
+        <div class="rule-item teal">
+          <div class="rule-num">ACTION 02</div>
+          <div class="rule-head">발행한다</div>
+          <div class="rule-desc">결과물을 블로그, 전자책, 웹페이지 URL로 세상 밖으로 내놓습니다.</div>
+        </div>
+        <div class="rule-item teal">
+          <div class="rule-num">ACTION 03</div>
+          <div class="rule-head">이름을 건다</div>
+          <div class="rule-desc">내 이름과 책임을 걸 수 있을 만큼 끝까지 검수합니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">📅 다가오는 지역 교육</div>
+      <div class="event-box">
+        <strong>광양청소년문화의집 피클 AI 교육</strong>
+        <p>일시: 2026년 12월 23일(수) 오후 4시 30분<br>장소: 광양청소년문화의집 2층 디지털룸</p>
+      </div>
+      <a class="cta-btn" href="#top">맨 위로 올라가기</a>
+    </section>
+
+    <footer>
+      이 페이지는 1개의 HTML 파일로 제작된 웹페이지 공유 예시입니다.<br>
+      광양 우리동네연구소 · 김영균
+    </footer>
+  </div>
+</body>
+</html>
